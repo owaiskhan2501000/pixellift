@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   siteUrl: "https://pixellift-rust.vercel.app",
   colabNotebookUrl:
     "https://colab.research.google.com/github/owaiskhan2501000/pixellift/blob/main/notebooks/PixelLift_Colab_GPU_Backend.ipynb",
-  supportUrl: "https://owaiskhan84.gumroad.com",
+  supportUrl: "https://owaiskhan84.gumroad.com/l/offline-4k-upscaler-kit",
   contactEmail: "owaiskhan2501000@gmail.com",
   tagline: "Free 4K AI Image & Video Upscaler — No Watermark",
   description:
@@ -25,9 +25,9 @@ export const RECOMMENDED_RESOURCES: RecommendedResource[] = [
     title: "Offline 4K Batch Image & Video Upscaler Kit",
     description:
       "Need to upscale 100+ photos or long videos without Colab session limits? Get the 1-click offline Real-ESRGAN + FFmpeg batch toolkit for Windows & Mac.",
-    href: "https://owaiskhan84.gumroad.com",
-    cta: "View Toolkit",
-    badge: "Pro Kit",
+    href: "https://owaiskhan84.gumroad.com/l/offline-4k-upscaler-kit",
+    cta: "Get the $12 Kit",
+    badge: "$12 Pro Kit",
   },
   {
     id: "ratecheck-tool",
