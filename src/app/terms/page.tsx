@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMetadata } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/monetization";
 
-export const metadata: Metadata = {
-  title: "Terms of Use",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/terms", title: "Terms of Use",
+  description: "Terms for using PixelLift's free, open-source image and video upscaler with your own Google Colab runtime.",
+});
 
 export default function TermsPage() {
   return (
@@ -20,6 +22,12 @@ export default function TermsPage() {
         Google Colab may disconnect or terminate free runtimes at any time without notice. For
         uninterrupted commercial workloads, consider Google Colab paid compute units or a local
         offline upscaler.
+      </p>
+      <p>
+        Google&apos;s Colab FAQ also restricts some uses of free runtimes, for example interacting
+        primarily through a web UI or connecting to remote proxies, and says such runtimes may be
+        terminated without warning. Running PixelLift this way may fall under those rules. You are
+        responsible for following Google&apos;s and Cloudflare&apos;s terms for your own account and runtime.
       </p>
     </main>
   );

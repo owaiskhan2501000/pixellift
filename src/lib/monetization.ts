@@ -4,11 +4,19 @@ export const SITE_CONFIG = {
   colabNotebookUrl:
     "https://colab.research.google.com/github/owaiskhan2501000/pixellift/blob/main/notebooks/PixelLift_Colab_GPU_Backend.ipynb",
   supportUrl: "https://owaiskhan84.gumroad.com/l/offline-4k-upscaler-kit",
+  githubUrl: "https://github.com/owaiskhan2501000/pixellift",
+  /** Last content change; used by the sitemap instead of a hard-coded date in the route. */
+  lastModified: "2026-12-15",
   contactEmail: "owaiskhan2501000@gmail.com",
   tagline: "Free 4K AI Image & Video Upscaler — No Watermark",
   description:
     "Upscale images and short videos up to 4K with Real-ESRGAN using your own free Google Colab T4 GPU. Zero watermarks, no signup, and files never touch PixelLift servers.",
 } as const;
+
+/** Kit link with a source tag so Gumroad / analytics can tell which prompt converted. */
+export function kitUrl(source: string): string {
+  return `${SITE_CONFIG.supportUrl}?utm_source=pixellift&utm_medium=site&utm_campaign=${encodeURIComponent(source)}`;
+}
 
 export interface RecommendedResource {
   id: string;
